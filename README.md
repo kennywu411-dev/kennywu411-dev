@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/kennywu411-dev/kennywu411-dev/main/assets/header-narrow.svg">
-  <img src="https://raw.githubusercontent.com/kennywu411-dev/kennywu411-dev/main/assets/header.svg" width="825" alt="Kenny Wu，大模型应用与 Agent。10 个开源项目，4 个 PR 合入上游，PyPI 已发布">
+  <img src="https://raw.githubusercontent.com/kennywu411-dev/kennywu411-dev/main/assets/header.svg" width="825" alt="Kenny Wu，大模型应用与 Agent。10 个开源项目，5 个 PR 合入上游，PyPI 已发布">
 </picture></p>
 
 你好，我是 Kenny。我做大模型应用和 Agent，重点放在可验证上：每个设计选择都有对照实验，数字能复现，模型拿不准的地方交给规则、校验或人工。同样的做法也用在量化研究上：先登记判定门槛，再看回测结果。
@@ -44,8 +44,9 @@
 - [sqlfluff #8905](https://github.com/sqlfluff/sqlfluff/pull/8905)：SQLite 方言允许 MATCH、VIRTUAL、LAST 作为标识符
 - [sqlfluff #8903](https://github.com/sqlfluff/sqlfluff/pull/8903)：SQLite 方言不再把裸函数和字面量解析成列引用
 - [sqlglot #8784](https://github.com/tobymao/sqlglot/pull/8784)：SQLite 中 REAL 和 FLOAT 按 8 字节 DOUBLE 解析
+- [mirascope #2973](https://github.com/Mirascope/mirascope/pull/2973)：Python SDK 的 OpenAI 流式输出中，工具调用之后的文字另起一个文本段
 
-进行中：[agentscope #3595](https://github.com/agentscope-ai/agentscope/pull/3595)、[unstructured #4665](https://github.com/Unstructured-IO/unstructured/pull/4665)、[mirascope #2973](https://github.com/Mirascope/mirascope/pull/2973)、[DB-GPT #3306](https://github.com/eosphoros-ai/DB-GPT/pull/3306)、[astroid #3465](https://github.com/pylint-dev/astroid/pull/3465)、[pylint #11788](https://github.com/pylint-dev/pylint/pull/11788)
+进行中：[agentscope #3595](https://github.com/agentscope-ai/agentscope/pull/3595)、[unstructured #4665](https://github.com/Unstructured-IO/unstructured/pull/4665)、[DB-GPT #3306](https://github.com/eosphoros-ai/DB-GPT/pull/3306)、[astroid #3465](https://github.com/pylint-dev/astroid/pull/3465)、[pylint #11788](https://github.com/pylint-dev/pylint/pull/11788)
 
 ## 常用技术
 
