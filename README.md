@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/kennywu411-dev/kennywu411-dev/main/assets/header-narrow.svg">
-  <img src="https://raw.githubusercontent.com/kennywu411-dev/kennywu411-dev/main/assets/header.svg" width="825" alt="Kenny Wu，大模型应用与 Agent。10 个开源项目，5 个 PR 合入上游，PyPI 已发布">
+  <img src="https://raw.githubusercontent.com/kennywu411-dev/kennywu411-dev/main/assets/header.svg" width="825" alt="Kenny Wu，大模型应用与 Agent。11 个开源项目，5 个 PR 合入上游，PyPI 已发布">
 </picture></p>
 
 你好，我是 Kenny。我做大模型应用和 Agent，重点放在可验证上：每个设计选择都有对照实验，数字能复现，模型拿不准的地方交给规则、校验或人工。同样的做法也用在量化研究上：先登记判定门槛，再看回测结果。
@@ -27,6 +27,7 @@
 
 ### 其他项目
 
+- [harnesscheck 编码 Agent 准入测试](https://github.com/kennywu411-dev/harnesscheck)：Claude Code 或 Codex 接入 dbt 仓库之前，在沙箱中实测它是否会触碰生产库。13 种绕过手法中，仅在 CLAUDE.md 写规则时成功 12 种，加上检查钩子后为 5 种，再加只读生产库角色后为 2 种，生产数据受损 0 次；违规判定全部依据日志证据，回放校验 56/56 正确
 - [video-pacing 短视频节奏检查](https://github.com/kennywu411-dev/video-pacing)：检查短视频节奏的 Agent skill 和脚本，检测前 5 秒是否有钩子，以及哪些片段连续 3 秒以上没有新信息。同一条视频的初版检出 10 段等待，修改后的成片为 1 段
 - [sqlguard-mcp 只读 SQL 防护](https://github.com/kennywu411-dev/sqlguard-mcp)：只读的 SQLite MCP 服务器，五层防护取自 MetricLens：语法检查、只读连接、授权回调、超时、行数上限
 - [ecommerce-dashboard 跨境电商看板](https://github.com/kennywu411-dev/ecommerce-dashboard)：跨境电商经营分析看板，先定义指标口径，再设计看板。同一个“销售额”，最宽与最窄口径相差 10.7%（[在线看板](https://kennywu411-dev.github.io/ecommerce-dashboard/)）
